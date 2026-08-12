@@ -1,2 +1,3 @@
 # Faizii_Projects
-This is my first repository on git
+This is my first Git Repository.
+Author - Faizan Ullah
